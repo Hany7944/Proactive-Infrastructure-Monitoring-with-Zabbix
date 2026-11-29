@@ -4,7 +4,7 @@
 
 ### Building a Centralized, Automated & Proactive Monitoring Solution
 
-<img src="docs/images/zabbix-project-overview.png" alt="Zabbix infrastructure monitoring project overview and architecture" width="100%">
+<img src="1.png" alt="Zabbix infrastructure monitoring project overview and architecture" width="100%">
 
 [![Zabbix](https://img.shields.io/badge/Monitoring-Zabbix-red?style=for-the-badge&logo=zabbix)](https://www.zabbix.com/)
 [![Linux](https://img.shields.io/badge/OS-Linux-orange?style=for-the-badge&logo=linux)](https://www.linux.org/)
